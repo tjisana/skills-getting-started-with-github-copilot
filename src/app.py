@@ -74,6 +74,42 @@ activities = {
         "schedule": "Mondays, 3:30 PM - 4:30 PM",
         "max_participants": 22,
         "participants": ["noah@mergington.edu", "grace@mergington.edu"]
+    },
+    "Volleyball Team": {
+        "description": "Competitive volleyball team for intramural and varsity play",
+        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 14,
+        "participants": ["rachel@mergington.edu", "tyler@mergington.edu"]
+    },
+    "Soccer Club": {
+        "description": "Soccer training and competitive match participation",
+        "schedule": "Mondays and Fridays, 3:30 PM - 5:00 PM",
+        "max_participants": 20,
+        "participants": ["sarah@mergington.edu"]
+    },
+    "Music Ensemble": {
+        "description": "Band, orchestra, and musical performance",
+        "schedule": "Wednesdays and Fridays, 4:00 PM - 5:00 PM",
+        "max_participants": 35,
+        "participants": ["ethan@mergington.edu", "chloe@mergington.edu"]
+    },
+    "Photography Club": {
+        "description": "Digital and film photography techniques and portfolio building",
+        "schedule": "Thursdays, 3:30 PM - 4:30 PM",
+        "max_participants": 16,
+        "participants": ["zoe@mergington.edu"]
+    },
+    "Robotics Team": {
+        "description": "Design and build robots for competitions",
+        "schedule": "Mondays and Wednesdays, 3:30 PM - 5:00 PM",
+        "max_participants": 18,
+        "participants": ["jacob@mergington.edu", "amelia@mergington.edu"]
+    },
+    "Math Club": {
+        "description": "Advanced mathematics, problem-solving, and math competitions",
+        "schedule": "Fridays, 3:30 PM - 4:30 PM",
+        "max_participants": 20,
+        "participants": ["benjamin@mergington.edu"]
     }
 }
 
